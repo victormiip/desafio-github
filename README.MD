@@ -17,7 +17,7 @@ Este projeto tem como objetivo utilizar o GitHub Copilot para auxiliar na soluç
 - GitHub
 - Visual Studio Code
 
-## ▶️ Como executar
+## Como executar
 
 No terminal, utilize:
 
